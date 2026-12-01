@@ -56,7 +56,7 @@ public class InMemoryUserRepository implements UserRepository {
     @Override
     public Optional<Client> findByAccount(String accountNumber) {
         for (Client c : findAllClients()) {
-            if (c.getAccount().getNumber().equals(accountNumber)) {
+            if (c.getAccount().getAccountNumber().equals(accountNumber)) {
                 return Optional.of(c);
             }
         }

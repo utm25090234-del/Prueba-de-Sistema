@@ -41,8 +41,8 @@ public class BankService {
         }
         checkBalance(from.getAccount(), amount);
         LocalDate today = LocalDate.now();
-        from.getAccount().subtract(amount, new Movement("Transferencia enviada", amount, "A " + to.getAccount().getNumber(), today));
-        to.getAccount().add(amount, new Movement("Transferencia recibida", amount, "De " + from.getAccount().getNumber(), today));
+        from.getAccount().subtract(amount, new Movement("Transferencia enviada", amount, "A " + to.getAccount().getAccountNumber(), today));
+        to.getAccount().add(amount, new Movement("Transferencia recibida", amount, "De " + from.getAccount().getAccountNumber(), today));
     }
 
     public List<User> getAllUsers() {

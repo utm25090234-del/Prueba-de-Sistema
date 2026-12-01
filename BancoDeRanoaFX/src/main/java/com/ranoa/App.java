@@ -10,19 +10,13 @@ import javafx.application.Application;
 import javafx.stage.Stage;
 
 /*
-BANCO DE RANOA - Versión JavaFX
+BANCO DE RANOA 
 01.- Iniciar sesión como cliente o administrador
 02.- Registrar clientes (y administradores con código)
 03.- Cliente: consultar saldo, depositar, retirar (con comisión), transferir e historial
 04.- Administrador: ver usuarios, ver saldo de una cuenta y eliminar usuarios con saldo en 0
+*/
 
-SOLID:
-S - Cada clase tiene una sola responsabilidad (modelo, repositorio, servicio, vista)
-O - Las vistas implementan Screen, se agregan pantallas nuevas sin tocar Navigator
-L - Client y Admin pueden usarse donde se espera un User
-I - Interfaces pequeñas (Screen, UserRepository)
-D - Los servicios dependen de la interfaz UserRepository, no de la clase concreta
- */
 public class App extends Application {
 
     @Override

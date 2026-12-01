@@ -39,7 +39,7 @@ public class AdminView implements Screen {
                 if (empty || user == null) {
                     setText(null);
                 } else if (user instanceof Client client) {
-                    setText(user.getName() + "  -  " + client.getAccount().getNumber());
+                    setText(user.getName() + "  -  " + client.getAccount().getAccountNumber());
                 } else {
                     setText(user.getName() + "  -  (" + user.getRole() + ")");
                 }

@@ -54,7 +54,7 @@ public class ClientView implements Screen {
 
         layout.getChildren().addAll(
                 Ui.title("Hola, " + client.getName()),
-                new Label("Cuenta: " + client.getAccount().getNumber()),
+                new Label("Cuenta: " + client.getAccount().getAccountNumber()),
                 lblBalance,
                 inputAmount, inputAccount,
                 new HBox(10, btnDeposit, btnWithdraw, btnTransfer),

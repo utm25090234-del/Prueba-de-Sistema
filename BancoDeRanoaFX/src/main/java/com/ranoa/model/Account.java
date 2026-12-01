@@ -6,21 +6,21 @@ import java.util.List;
 //La cuenta solo sabe cuánto dinero tiene y sus movimientos
 public class Account {
 
-    private final String number;
-    private double balance;
+    private final String Cantidad;
+    private double Balance;
     private final List<Movement> history = new ArrayList<>();
 
-    public Account(String number, double balance) {
-        this.number = number;
-        this.balance = balance;
+    public Account(String Cantidad, double balance) {
+        this.Cantidad = Cantidad;
+        this.Balance = balance;
     }
 
-    public String getNumber() {
-        return number;
+    public String getCantidad() {
+        return Cantidad;
     }
 
     public double getBalance() {
-        return balance;
+        return Balance;
     }
 
     public List<Movement> getHistory() {
@@ -28,12 +28,17 @@ public class Account {
     }
 
     public void add(double amount, Movement movement) {
-        balance += amount;
+        Balance += amount;
         history.add(movement);
     }
 
     public void subtract(double amount, Movement movement) {
-        balance -= amount;
+        Balance -= amount;
         history.add(movement);
+    }
+
+    public String getAccountNumber() {
+    
+        throw new UnsupportedOperationException("Unimplemented method 'getAccountNumber'");
     }
 }

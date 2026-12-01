@@ -45,7 +45,7 @@ public class RegisterView implements Screen {
                         inputPassword2.getText(), inputCode.getText());
                 String extra = "";
                 if (user instanceof Client client) {
-                    extra = "\nTu número de cuenta es: " + client.getAccount().getNumber();
+                    extra = "\nTu número de cuenta es: " + client.getAccount().getAccountNumber();
                 }
                 Ui.info("Has sido registrado con éxito, bienvenido: " + user.getName() + extra);
                 navigator.goToHome(user);

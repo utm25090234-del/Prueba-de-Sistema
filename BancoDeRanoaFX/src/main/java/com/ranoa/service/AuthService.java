@@ -18,7 +18,7 @@ public class AuthService {
     public AuthService(UserRepository repository) {
         this.repository = repository;
     }
-    //Iniciamos sesion ccon el nombre de usuario y contraseña,si no exixte el usuario o la contraseña es incorrecta se lanza una excepcion 
+    //Iniciamos sesion ccon el nombre de usuario y contraseña,si no exixte el usuario o la contraseña es incorrecta se lanza una excepcion B
     public User login(String name, String password) {
         User user = repository.findByName(name.toLowerCase())
                 .orElseThrow(() -> new IllegalArgumentException("No hay una cuenta con los datos registrados"));
@@ -44,7 +44,7 @@ public class AuthService {
         //Si escribió un código, intentamos registrarlo como administrador
         if (!adminCode.isBlank()) {
             if (!isValidCode(adminCode)) {
-                throw new IllegalArgumentException("Código para ingresar como administrador no es ");
+                throw new IllegalArgumentException("tu codigo para registrarte como administrador esta incorrecto ");
             }
             user = new Admin(repository.nextId(), name, password);
         } else {
